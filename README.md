@@ -36,7 +36,7 @@
 | `figures/` | 过程截图（15 张） |
 | `firmware/` | 固件、boot、recovery、校验清单 |
 
-**刷机包与镜像**在 [Releases](../../releases) 里：
+**刷机包与镜像**在 [Releases](https://github.com/lingxixingxi/sch-p729-android11/releases) 里：
 
 - `EXPERIMENTAL-lineage-18.1-SCH-P729-CTC.zip` — 完整刷机包（483 MB）
 - `05-p729-ctc-twrp-test.tar` — 精简 TWRP（Odin 刷入用）

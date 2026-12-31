@@ -1,0 +1,7 @@
+{
+  "name": "sch-p729-android11",
+  "private": false,
+  "has_wiki": false,
+  "description": "把 2013 年的三星电信定制机 SCH-P729 刷成 Android 11 - 完整过程与内核级修复",
+  "has_issues": true
+}
